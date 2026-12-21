@@ -1,0 +1,20 @@
+{
+  "success": true,
+  "data": {
+    "latest_version": "1.0.12",
+    "latest_build_number": 46,
+    "minimum_supported_version": "1.0.12",
+    "minimum_supported_build_number": 46,
+    "update_required": true,
+    "force_update": true,
+    "env": "prod",
+    "title": "Twigg has closed",
+    "message": "Thank you for trusting Twigg. All your data will be permanently deleted by 31 December 2026. Questions: contact@twigg.one",
+    "update_url": {
+      "android": "https://api.twigg.one/api/v1/closed-service",
+      "ios": "https://api.twigg.one/api/v1/closed-service"
+    },
+    "release_notes": [],
+    "released_at": "2026-09-02T10:00:00Z"
+  }
+}

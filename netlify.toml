@@ -10,3 +10,24 @@
   from = "/expert/home-loan"
   to = "/expert-home-loan.html"
   status = 200
+
+# Twigg has closed. The released apps still call https://api.twigg.one/api/...
+# (api.twigg.one is a domain alias of this site). Their version check draws the
+# "Twigg has closed" dialog, so it must answer with JSON. These files come from
+# twigg-main/closed-site (scripts/build_closed_site.py) and are not edited here.
+[[headers]]
+  for = "/api/v1/metrics/app/version"
+  [headers.values]
+    Content-Type = "application/json"
+    Cache-Control = "no-store"
+
+[[headers]]
+  for = "/api/v1/user/preferences"
+  [headers.values]
+    Content-Type = "application/json"
+    Cache-Control = "no-store"
+
+[[headers]]
+  for = "/api/v1/closed-service"
+  [headers.values]
+    Content-Type = "text/html; charset=utf-8"
