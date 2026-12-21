@@ -23,7 +23,7 @@ const bricolage = Bricolage_Grotesque({
 });
 export const metadata: Metadata = {
   title: "Twigg",
-  description: "Turning money chaos into clarity, one breakthrough at a time.",
+  description: "Twigg has closed. Thank you for trusting Twigg.",
   icons: {
     icon: [
       { url: "/favicon.ico" },

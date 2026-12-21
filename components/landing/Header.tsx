@@ -2,18 +2,11 @@
 import { Menu, X } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
-import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 
-const navLinks = [
-  { label: "How It Works", href: "#how-it-works" },
-  { label: "Features", href: "#features" },
-  { label: "Security", href: "#security" },
-  { label: "Team", href: "/team" }, // ✅ changed
-];
+const navLinks = [{ label: "Team", href: "/team" }];
 
 export const Header = () => {
-  const router = useRouter();
   const [scrolled, setScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
 
@@ -31,30 +24,6 @@ export const Header = () => {
       document.body.style.overflow = "";
     };
   }, [menuOpen]);
-const redirectToStore = () => {
-  const userAgent = navigator.userAgent || navigator.vendor ;
-
-  // iOS devices
-  const isIOS = /iPad|iPhone|iPod/.test(userAgent);
-
-  // Android devices
-  const isAndroid = /android/i.test(userAgent);
-
-  // Mac (including Apple Silicon Macs that can run iOS apps)
-  const isMac = /Macintosh|MacIntel|MacPPC|Mac68K/.test(userAgent);
-
-  if (isAndroid) {
-    window.location.href =
-      "https://play.google.com/store/apps/details?id=com.aadyantx.twigg";
-  } else if (isIOS || isMac) {
-    window.location.href =
-      "https://apps.apple.com/in/app/twigg-one/id6758598241";
-  } else {
-    // fallback (Windows/Linux → Play Store or landing page)
-    window.location.href =
-      "https://play.google.com/store/apps/details?id=com.aadyantx.twigg";
-  }
-};
   return (
     <>
       <header
@@ -95,12 +64,6 @@ ${menuOpen ? "rounded-b-[24px] rounded-t-none md:rounded-[100px] top-0  pt-2" : 
                 {link.label}
               </Link>
             ))}
-            <button
-              onClick={redirectToStore}
-              className="hidden md:block px-12 w-[178px] py-3 rounded-full text-[16px] font-semibold bg-[#BC9313] text-white hover:bg-[#f1c33a] transition-all hover:scale-105 cursor-pointer"
-            >
-              Join Beta
-            </button>
           </nav>
 
           {/* Desktop CTA Button */}
@@ -139,18 +102,6 @@ ${menuOpen ? "rounded-b-[24px] rounded-t-none md:rounded-[100px] top-0  pt-2" : 
             ))}
           </nav>
 
-          <div className="px-2 pt-[28px] pb-5">
-            <button
-              onClick={() => {
-                setMenuOpen(false);
-
-                redirectToStore();
-              }}
-              className="w-[142px] py-[11px] rounded-[10px] bg-[#BC9313] text-[#FDF9F0] font-semibold font-switzer text-[14px] hover:bg-[#f1c33a] transition-all cursor-pointer"
-            >
-              Download app
-            </button>
-          </div>
         </div>
       </header>
 

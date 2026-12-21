@@ -13,15 +13,6 @@ export default function Footer() {
       ],
     },
     {
-      title: "Product",
-      links: [
-        // { name: "Features", href: "#features" },
-        { name: "How It Works", href: "#how-it-works" },
-  { name: "Features", href: "#features" },
-  { name: "Security", href: "#security" },
-      ],
-    },
-    {
       title: "Disclosures",
       links: [
         { name: "Terms & Conditions", href: "/terms-condition" }, // ✅ navigates to /terms-condition
