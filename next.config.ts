@@ -10,26 +10,6 @@ const nextConfig: NextConfig = {
       },
     ],
   },
-  async rewrites() {
-    return [
-      {
-        source: "/gaps",
-        destination: "/gaps.html",
-      },
-      {
-        source: "/download",
-        destination: "/download.html",
-      },
-      {
-        source: "/expert/insurance",
-        destination: "/expert-insurance.html",
-      },
-      {
-        source: "/expert/home-loan",
-        destination: "/expert-home-loan.html",
-      },
-    ];
-  },
 };
 
 export default nextConfig;

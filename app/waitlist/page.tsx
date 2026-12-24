@@ -1,12 +1,6 @@
-import WaitlistForm from "@/components/WaitlistingForm"
+import { redirect } from "next/navigation";
 
-const Page = () => {
-
-    return(
-        <div>
-            <WaitlistForm />
-        </div>
-    )
-
+// Twigg has closed: this page no longer collects anything.
+export default function Page() {
+  redirect("/");
 }
-export default Page;
