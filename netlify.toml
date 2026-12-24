@@ -38,3 +38,10 @@
   for = "/api/v1/closed-service"
   [headers.values]
     Content-Type = "text/html; charset=utf-8"
+
+# The team page is gone.
+[[redirects]]
+  from = "/team"
+  to = "/"
+  status = 301
+  force = true

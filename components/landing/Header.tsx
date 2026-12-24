@@ -4,8 +4,6 @@ import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useState } from "react";
 
-const navLinks = [{ label: "Team", href: "/team" }];
-
 export const Header = () => {
   const [scrolled, setScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
@@ -52,20 +50,6 @@ ${menuOpen ? "rounded-b-[24px] rounded-t-none md:rounded-[100px] top-0  pt-2" : 
             </div>
           </Link>
 
-          {/* Desktop Nav */}
-          <nav className="hidden md:flex items-center gap-[56px]">
-            {navLinks.map((link) => (
-              <Link
-                key={link.label}
-                href={link.href}
-                onClick={() => setMenuOpen(false)}
-                className="text-[#FDF9F0] text-[16px] font-switzer px-2 hover:text-[#BC9313] transition-colors duration-200"
-              >
-                {link.label}
-              </Link>
-            ))}
-          </nav>
-
           {/* Desktop CTA Button */}
 
           {/* Mobile Hamburger / Close */}
@@ -89,18 +73,6 @@ ${menuOpen ? "rounded-b-[24px] rounded-t-none md:rounded-[100px] top-0  pt-2" : 
           className={`md:hidden overflow-hidden transition-all duration-300 ease-in-out
             ${menuOpen ? "max-h-[400px] opacity-100" : "max-h-0 opacity-0"}`}
         >
-          <nav className="flex flex-col px-1 pt-5 pb-2 gap-[24px]">
-            {navLinks.map((link) => (
-              <Link
-                key={link.label}
-                href={link.href}
-                onClick={() => setMenuOpen(false)}
-                className="text-[#FDF9F0] text-[16px] font-switzer  px-2  hover:text-[#BC9313] transition-colors duration-200"
-              >
-                {link.label}
-              </Link>
-            ))}
-          </nav>
 
         </div>
       </header>
